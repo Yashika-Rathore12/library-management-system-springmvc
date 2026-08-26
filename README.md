@@ -50,7 +50,7 @@ A complete **Library Management System** developed using **Java Spring MVC, Hibe
 
 ## 🗄️ Database
 
-Import the `library_management.sql` file into MySQL before running the project.
+Import the `lms.sql` file into MySQL before running the project.
 
 ## 💡 Highlights
 
