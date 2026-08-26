@@ -1,0 +1,88 @@
+@charset "UTF-8";
+
+/* Page */
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef4ff;
+}
+
+/* Login Container */
+.container {
+    width: 400px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Main Heading */
+h2 {
+    text-align: center;
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+/* Login Heading */
+h3 {
+    text-align: center;
+    color: #374151;
+    margin-bottom: 25px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #374151;
+}
+
+/* Input Fields */
+input {
+    padding: 11px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Input Focus */
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Login Button */
+button {
+    padding: 12px;
+    margin-top: 5px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Error Message */
+.error {
+    text-align: center;
+    color: #dc2626;
+    background-color: #fee2e2;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+}

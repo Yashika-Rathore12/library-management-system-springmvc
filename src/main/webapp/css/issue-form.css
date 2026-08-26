@@ -1,0 +1,96 @@
+@charset "UTF-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8fc;
+    color: #263238;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    text-align: center;
+    color: #1565c0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+h3 {
+    text-align: center;
+    color: #455a64;
+    margin-bottom: 28px;
+}
+
+label {
+    display: block;
+    margin-top: 17px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #37474f;
+}
+
+select,
+input[type="date"],
+input[type="number"] {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #b0bec5;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+    color: #263238;
+}
+
+select:focus,
+input[type="date"]:focus,
+input[type="number"]:focus {
+    outline: none;
+    border-color: #1565c0;
+    box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.12);
+}
+
+button {
+    width: 100%;
+    margin-top: 28px;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #1565c0;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+        padding: 22px;
+        margin: 25px auto;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
